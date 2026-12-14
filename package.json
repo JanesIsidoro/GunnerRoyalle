@@ -1,0 +1,17 @@
+{
+  "name": "gunner-royalle",
+  "version": "1.0.0",
+  "description": "Multiplayer 2D battle royale with guns for the browser (phone), join via QR code",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  }
+}
